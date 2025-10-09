@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    @vite('resources/css/app.css')
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-    <h1>Liste contact</h1>
+    <h1 class="text-3xl font-bold underline">Liste contact</h1>
     <table border="1">
         <tr>
             <th>ID</th>

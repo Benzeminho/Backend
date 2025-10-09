@@ -31,6 +31,6 @@ class contactController extends Controller
 
     public function list(){
         $contacts = Contact::all();
-        return view('liste_contact', compact('contacts'));
+        return view('list_contact', compact('contacts'));
     }
 }
