@@ -3,7 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use app\Models\contact;
+use App\Models\Contact;
 
 class contactController extends Controller
 {
@@ -27,5 +27,9 @@ class contactController extends Controller
     
         // Redirection avec message de succès
         return redirect()->route('contact')->with('success', 'Votre message a été envoyé avec succès !');
+    }
+
+    public function list(){
+        return view('list_contact');
     }
 }
